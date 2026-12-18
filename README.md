@@ -1,16 +1,22 @@
-## Hi there 👋
+# Good morning, I'm Mitchel-Osborne73 🌿
 
-<!--
-**Mitchel-Osborne73/Mitchel-Osborne73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · learning Korean
 
-Here are some ideas to get you started:
+> There is always a bug. | Build engineer · Python · Estonian & Finnish speaker · tennis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Java, C#, Scala, Rust & Linux, C, Julia
+
+### Off-screen
+
+- Loves retro computing and fishing
+- Will happily debate editor themes
+
+### Languages
+
+- Native Spanish, conversational Lithuanian
+
+### About me
+
+- 💬 Ask me about automation
+- 🔭 Currently building a home lab setup
+- 🌱 Learning Korean and Mandarin
